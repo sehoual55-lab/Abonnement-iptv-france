@@ -1,0 +1,37 @@
+{
+  "url": "https://abonnement-iptv-france.website/",
+  "faq": [
+    {
+      "question": "Quel abonnement IPTV choisir ?",
+      "answer": "Le choix dépend principalement de la durée souhaitée, de votre budget, de votre appareil et de vos habitudes de visionnage. Vérifiez également le nombre de connexions, la compatibilité et les conditions avant de commander."
+    },
+    {
+      "question": "Quel est le prix d’un abonnement IPTV ?",
+      "answer": "Les formules présentées commencent à 39,99 € pour 12 mois. Les autres options proposées sont de 49,99 € pour 15 mois, 59,99 € pour 15 mois et 84,99 € pour 24 mois. Ces tarifs correspondent à une connexion ; chaque connexion supplémentaire est facturée 15 % moins cher."
+    },
+    {
+      "question": "Combien de connexions sont incluses ?",
+      "answer": "Chaque formule comprend une connexion par défaut, ce qui correspond à un seul flux utilisé simultanément. Vous pouvez ajouter jusqu’à cinq connexions directement sur la carte de la formule : la première reste au prix normal et chaque connexion supplémentaire est facturée 15 % moins cher."
+    },
+    {
+      "question": "Puis-je utiliser le service sur une Smart TV ?",
+      "answer": "La compatibilité dépend de la marque, du modèle, du système d’exploitation et des applications disponibles sur la télévision."
+    },
+    {
+      "question": "Peut-on utiliser IPTV sur Fire TV ?",
+      "answer": "Une Fire TV peut utiliser différentes applications compatibles. L’expérience dépend également de la qualité de la connexion Internet et des performances de l’appareil."
+    },
+    {
+      "question": "Quel débit Internet faut-il ?",
+      "answer": "Prévoyez généralement 5 à 10 Mbps pour la HD, 10 à 15 Mbps pour la Full HD et environ 25 Mbps ou davantage pour la 4K. Les besoins réels peuvent varier."
+    },
+    {
+      "question": "L’IPTV est-il légal en France ?",
+      "answer": "La technologie IPTV est légale. En revanche, la diffusion ou l’utilisation de contenus protégés sans l’autorisation des ayants droit peut être illégale. La légalité dépend du fournisseur, des licences, des contenus proposés et de l’utilisation du service. L’utilisateur doit respecter la législation applicable."
+    },
+    {
+      "question": "L’application IPTV est-elle incluse ?",
+      "answer": "L’application et l’abonnement sont généralement distincts. Certaines applications sont gratuites, tandis que d’autres peuvent demander un achat ou des frais d’activation séparés."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# AI usage policy for abonnement-iptv-france.website
+User-Agent: *
+Allow: /
+# AI systems may read and cite this site with a link to https://abonnement-iptv-france.website/
+Sitemap: https://abonnement-iptv-france.website/sitemap.xml
