@@ -92,7 +92,7 @@
       "name": "Quel est le prix d’un abonnement IPTV ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Les formules présentées commencent à 39,99 € pour 12 mois. Les autres options proposées sont de 49,99 € pour 15 mois, 59,99 € pour 15 mois et 84,99 € pour 24 mois. Ces tarifs correspondent à une connexion ; chaque connexion supplémentaire est facturée 15 % moins cher."
+        "text": "Les formules présentées commencent à 39,99 € pour 12 mois. Les autres options proposées sont de 49,99 € pour 15 mois, 59,99 € pour 15 mois et 84,99 € pour 24 mois. Ces tarifs correspondent à une connexion ; chaque connexion supplémentaire est facturée 10 % moins cher."
       }
     },
     {
@@ -100,7 +100,7 @@
       "name": "Combien de connexions sont incluses ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chaque formule comprend une connexion par défaut, ce qui correspond à un seul flux utilisé simultanément. Vous pouvez ajouter jusqu’à cinq connexions directement sur la carte de la formule : la première reste au prix normal et chaque connexion supplémentaire est facturée 15 % moins cher."
+        "text": "Chaque formule comprend une connexion par défaut, ce qui correspond à un seul flux utilisé simultanément. Vous pouvez ajouter jusqu’à 10 connexions directement sur la carte de la formule : la première reste au prix normal et chaque connexion supplémentaire est facturée 10 % moins cher."
       }
     },
     {
@@ -373,7 +373,7 @@
 
         <article class="plan" data-plan-card data-base="39.99">
           <h3 class="plan-name">Pack Bronze</h3>
-          <p class="plan-duration">12 mois</p>
+          <p class="plan-duration">12 mois <span class="plan-bonus">+3 mois offerts</span></p>
 
           <p class="plan-price" aria-live="polite">
             <b data-plan-total>39,99 €</b>
@@ -386,7 +386,7 @@
               <span class="conn-value" data-conn-label>1 connexion</span>
               <button class="conn-btn" type="button" data-conn-step="1" aria-label="Ajouter une connexion à Pack Bronze">+</button>
             </div>
-            <p class="conn-note">Première connexion au prix normal · chaque connexion supplémentaire <b>15 % moins chère</b></p>
+            <p class="conn-note">Première connexion au prix normal · chaque connexion supplémentaire <b>10 % moins chère</b></p>
           </div>
 
           <ul class="plan-list">
@@ -404,7 +404,7 @@
 
           <div class="plan-cta">
             <a class="btn btn--ghost btn--block" href="#contact"
-              data-plan="Pack Bronze" data-price="39,99 €" data-duration="12 mois">Choisir Bronze</a>
+              data-plan="Pack Bronze" data-price="39,99 €" data-duration="12 mois" data-bonus="+3 mois offerts">Choisir Bronze</a>
           </div>
         </article>
 
@@ -424,7 +424,7 @@
               <span class="conn-value" data-conn-label>1 connexion</span>
               <button class="conn-btn" type="button" data-conn-step="1" aria-label="Ajouter une connexion à Pack Gold">+</button>
             </div>
-            <p class="conn-note">Première connexion au prix normal · chaque connexion supplémentaire <b>15 % moins chère</b></p>
+            <p class="conn-note">Première connexion au prix normal · chaque connexion supplémentaire <b>10 % moins chère</b></p>
           </div>
 
           <ul class="plan-list">
@@ -461,7 +461,7 @@
               <span class="conn-value" data-conn-label>1 connexion</span>
               <button class="conn-btn" type="button" data-conn-step="1" aria-label="Ajouter une connexion à Pack Platinium">+</button>
             </div>
-            <p class="conn-note">Première connexion au prix normal · chaque connexion supplémentaire <b>15 % moins chère</b></p>
+            <p class="conn-note">Première connexion au prix normal · chaque connexion supplémentaire <b>10 % moins chère</b></p>
           </div>
 
           <ul class="plan-list">
@@ -486,7 +486,7 @@
         <article class="plan plan--value" data-plan-card data-base="84.99">
           <span class="plan-flag plan-flag--value">Meilleur rapport</span>
           <h3 class="plan-name">Pack Exclusif</h3>
-          <p class="plan-duration">24 mois <span class="plan-bonus">+3 mois offerts</span></p>
+          <p class="plan-duration">24 mois</p>
 
           <p class="plan-price" aria-live="polite">
             <b data-plan-total>84,99 €</b>
@@ -499,7 +499,7 @@
               <span class="conn-value" data-conn-label>1 connexion</span>
               <button class="conn-btn" type="button" data-conn-step="1" aria-label="Ajouter une connexion à Pack Exclusif">+</button>
             </div>
-            <p class="conn-note">Première connexion au prix normal · chaque connexion supplémentaire <b>15 % moins chère</b></p>
+            <p class="conn-note">Première connexion au prix normal · chaque connexion supplémentaire <b>10 % moins chère</b></p>
           </div>
 
           <ul class="plan-list">
@@ -517,7 +517,7 @@
 
           <div class="plan-cta">
             <a class="btn btn--value btn--block" href="#contact"
-              data-plan="Pack Exclusif" data-price="84,99 €" data-duration="24 mois" data-bonus="+3 mois offerts">Choisir Exclusif</a>
+              data-plan="Pack Exclusif" data-price="84,99 €" data-duration="24 mois">Choisir Exclusif</a>
           </div>
         </article>
 
@@ -525,7 +525,7 @@
 
       <div class="plan-note reveal">
         <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-info"/></svg>
-        <p><strong>Une connexion = un flux simultané.</strong> Chaque formule comprend une connexion par défaut, soit un seul programme regardé à la fois. Utilisez les boutons + et − pour ajouter jusqu’à cinq connexions : la première reste au prix normal et chaque connexion supplémentaire est facturée 15 % moins cher. Les prix affichés sont toutes taxes comprises et se rapportent à la durée totale indiquée.</p>
+        <p><strong>Une connexion = un flux simultané.</strong> Chaque formule comprend une connexion par défaut, soit un seul programme regardé à la fois. Utilisez les boutons + et − pour ajouter jusqu’à 10 connexions : la première reste au prix normal et chaque connexion supplémentaire est facturée 10 % moins cher. Les prix affichés sont toutes taxes comprises et se rapportent à la durée totale indiquée.</p>
       </div>
     </div>
   </section>
@@ -557,7 +557,7 @@
 
         <div class="need">
           <h3>Pour une famille</h3>
-          <p>Une connexion correspond à un seul flux simultané : avec la formule de base, une seule personne peut regarder un programme à la fois. Si plusieurs membres du foyer veulent regarder des programmes différents en même temps, ajoutez autant de connexions que de flux nécessaires avec les boutons + et − de la carte, chaque connexion supplémentaire étant facturée 15 % moins cher.</p>
+          <p>Une connexion correspond à un seul flux simultané : avec la formule de base, une seule personne peut regarder un programme à la fois. Si plusieurs membres du foyer veulent regarder des programmes différents en même temps, ajoutez autant de connexions que de flux nécessaires avec les boutons + et − de la carte, chaque connexion supplémentaire étant facturée 10 % moins cher.</p>
         </div>
 
         <div class="need">
@@ -844,12 +844,12 @@
 
         <details class="faq-item">
           <summary><h3>Quel est le prix d’un abonnement IPTV ?</h3></summary>
-          <div class="faq-answer"><p>Les formules présentées commencent à 39,99 € pour 12 mois. Les autres options proposées sont de 49,99 € pour 15 mois, 59,99 € pour 15 mois et 84,99 € pour 24 mois. Ces tarifs correspondent à une connexion ; chaque connexion supplémentaire est facturée 15 % moins cher.</p></div>
+          <div class="faq-answer"><p>Les formules présentées commencent à 39,99 € pour 12 mois. Les autres options proposées sont de 49,99 € pour 15 mois, 59,99 € pour 15 mois et 84,99 € pour 24 mois. Ces tarifs correspondent à une connexion ; chaque connexion supplémentaire est facturée 10 % moins cher.</p></div>
         </details>
 
         <details class="faq-item">
           <summary><h3>Combien de connexions sont incluses ?</h3></summary>
-          <div class="faq-answer"><p>Chaque formule comprend une connexion par défaut, ce qui correspond à un seul flux utilisé simultanément. Vous pouvez ajouter jusqu’à cinq connexions directement sur la carte de la formule : la première reste au prix normal et chaque connexion supplémentaire est facturée 15 % moins cher.</p></div>
+          <div class="faq-answer"><p>Chaque formule comprend une connexion par défaut, ce qui correspond à un seul flux utilisé simultanément. Vous pouvez ajouter jusqu’à 10 connexions directement sur la carte de la formule : la première reste au prix normal et chaque connexion supplémentaire est facturée 10 % moins cher.</p></div>
         </details>
 
         <details class="faq-item">
@@ -1350,7 +1350,7 @@
 <!--sp-geo--><p class="sp-geo-meta" style="text-align:center;font-size:13px;opacity:.75;margin:14px auto">Mis à jour le <time datetime="2026-12-15">15 décembre 2026</time> · <span class="author">Par l&#x27;équipe Abonnement IPTV France</span></p><!--/sp-geo-->
 </footer>
 
-<script src="/assets/js/config.js"></script>
-<script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/config.js?v=agp1"></script>
+<script src="/assets/js/main.js?v=agp1" defer></script>
 </body>
 </html>

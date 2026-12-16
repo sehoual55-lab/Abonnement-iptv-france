@@ -9,15 +9,15 @@
   var contact = cfg.contact || {};
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  var MAX_CONN = 5;
-  var REMISE = 0.15; /* chaque connexion supplémentaire : -15 % */
+  var MAX_CONN = 10;
+  var REMISE = 0.10; /* chaque connexion supplémentaire : -10 % */
 
   function euro(value) {
     return value.toFixed(2).replace(".", ",") + " €";
   }
 
   function totalFor(base, connections) {
-    return base * (1 + (1 - REMISE) * (connections - 1));
+    return connections <= 1 ? base : Math.round((Math.round(base * (1 + (1 - REMISE) * (connections - 1))) - 0.01) * 100) / 100;
   }
 
   /* ---------- 1. Menu mobile ---------- */

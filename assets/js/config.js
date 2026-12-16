@@ -11,7 +11,7 @@
 
 window.SITE_CONFIG = {
   /* Remise appliquée à chaque connexion supplémentaire (voir aussi assets/js/main.js).
-     Valeur actuelle : 15 %, maximum 5 connexions par formule. */
+     Valeur actuelle : 10 %, maximum 10 connexions par formule. */
 
   contact: {
     /* Numéro WhatsApp au format international, sans « + »,
