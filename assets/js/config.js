@@ -16,10 +16,10 @@ window.SITE_CONFIG = {
   contact: {
     /* Numéro WhatsApp au format international, sans « + »,
        sans espace et sans zéro initial. Exemple : "33612345678" */
-    whatsapp: "447412836986",
+    whatsapp: "16615413954",
 
     /* Affichage lisible du même numéro (widget et fenêtre de commande). */
-    whatsappAffiche: "+44 7412 836986",
+    whatsappAffiche: "+1 (661) 541-3954",
 
     /* Adresse e-mail de commande. Exemple : "contact@abonnement-iptv-france.website" */
     email: "",
