@@ -1,6 +1,6 @@
 # Abonnement IPTV France
 
-Site vitrine français pour `https://abonnement-iptv-france.website`, déployé sur Vercel.
+Site vitrine français pour `https://www.abonnement-iptv-france.website`, déployé sur Vercel.
 
 ## Stack
 
@@ -61,7 +61,7 @@ Toutes les icônes sont des SVG originaux regroupés dans un sprite en ligne.
    Date · Nom · Email · Téléphone · Formule · Prix (€) · Connexions · Paiement · Statut.
    Sans endpoint, tout continue de fonctionner par WhatsApp.
 
-4. **Search Console** — soumettre `https://abonnement-iptv-france.website/sitemap.xml`.
+4. **Search Console** — soumettre `https://www.abonnement-iptv-france.website/sitemap.xml`.
 
 ## Modifier le contenu
 

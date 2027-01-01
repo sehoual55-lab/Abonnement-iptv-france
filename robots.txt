@@ -3,7 +3,7 @@ Allow: /
 
 Disallow: /_sources/
 
-Sitemap: https://abonnement-iptv-france.website/sitemap.xml
+Sitemap: https://www.abonnement-iptv-france.website/sitemap.xml
 
 # AI search engines may read and cite this site
 User-agent: GPTBot
